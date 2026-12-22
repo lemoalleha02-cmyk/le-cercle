@@ -1,0 +1,2 @@
+function archives(){v.innerHTML='<h2>Les Archives</h2><p>Les sources documentaires sont révélées après chaque réponse. Le registre historique et les missions secrètes ouvriront ultérieurement.</p>'}async function boot(){try{if(!window.supabase)throw Error('Bibliothèque Supabase indisponible. Vérifie ta connexion Internet.');db ||= window.supabase.createClient('https://fiqeudvepfoitjpsysym.supabase.co','sb_publishable_hkKuZRERoabh5SDS6lo3xA_M474cTDf');const {data,error}=await db.auth.getSession();if(error)throw error;await session(data.session)}catch(e){fail(e)}}boot();
+
